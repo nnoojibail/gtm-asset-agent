@@ -14,6 +14,7 @@ Three specialized agents + one orchestrator:
 |---|---|
 | **Agent 1 — Analyst** | Reads the image + copy → extracts brand context (tone, audience, visual style) |
 | **Agent 2 — Localizer** | Adapts copy per region with cultural intelligence (not just translation) |
+| **Human-in-the-loop gate** | Pipeline pauses after Agents 1 and 2 so the user can review all localized copy before rendering. Write actions (rendering, saving to memory) require human approval — reads are autonomous. |
 | **Agent 3 — Renderer** | Generates billboard + web HTML/CSS mockups per region |
 | **Orchestrator** | Sequences the pipeline, handles errors, manages human approval gate |
 
