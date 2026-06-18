@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+memory/brand_memory.json
+.DS_Store

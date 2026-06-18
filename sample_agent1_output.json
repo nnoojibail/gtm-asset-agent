@@ -1,0 +1,45 @@
+{
+  "product_category": "Food condiment / traditional Indian accompaniment",
+  "product_name": "Coconut Chutney",
+  "visual_tone": "warm, nostalgic, artisanal",
+  "color_palette": [
+    "warm ivory white (chutney)",
+    "muted linen / cream (tablecloth)",
+    "rich brass and copper (vessels)",
+    "deep forest green (banana leaves and curry leaves)",
+    "crimson red (dried chillies)"
+  ],
+  "setting": "A sunlit South Indian kitchen table, featuring traditional brass and copper vessels, idli on banana leaf, masala dosa, and the chutney as the centrepiece — morning meal tableau",
+  "cultural_signals": [
+    "Banana leaf plating — South Indian dining tradition",
+    "Brass oil lamp (kuthu vilakku) visible in background",
+    "Idli and masala dosa — canonical South Indian breakfast dishes",
+    "Copper and brass vessels — traditional Indian kitchen",
+    "Dried red chillies hanging — common South Indian kitchen motif",
+    "Mustard seeds and curry leaf tempering visible on chutney"
+  ],
+  "implied_audience": "South Asian diaspora craving authentic regional food, food enthusiasts seeking genuine Indian flavors, premium grocery shoppers",
+  "copy_register": "supremely confident, declarative, hyperbolic — almost defiant in its simplicity",
+  "copy_strategy": "Leads with absolute authority. No adjectives, no features — just a definitive claim. The period after 'Ever.' is doing heavy lifting.",
+  "brand_personality": [
+    "authentic",
+    "unapologetic",
+    "heritage-rooted",
+    "confident",
+    "warm"
+  ],
+  "visual_hierarchy_notes": "Eye goes to the chutney bowl first (foreground, centered, lit), then to the idli plate (white softness, left), then to the dosa (crispy contrast, right), then brass vessels and window light in background",
+  "localization_watch": [
+    "The cultural context (idli, dosa, banana leaf) is deeply South Indian — invisible to US/JP audiences without context",
+    "The 'Ever.' superlative reads as confident in US but may feel boastful in Japanese market",
+    "Brass/copper vessels signal premium heritage to Indian audience but may read as 'exotic' to Western markets",
+    "Dried chillies signal spice — may need calibration per market's spice tolerance expectations"
+  ],
+  "suggested_tone_per_format": {
+    "billboard": "Single bold claim, minimal words, let the food imagery do the work — hero the bowl close-up",
+    "web_pdp": "Lead with heritage story and sensory description, then ingredients/use cases, then the bold claim as a closer"
+  },
+  "brand_name": "Coconut Chutney Co",
+  "raw_copy": "The best coconut chutney. Ever.",
+  "had_prior_memory": false
+}
